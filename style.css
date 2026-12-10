@@ -1,0 +1,101 @@
+/* ==========כל האתר======= */
+body {
+    font-family: "Rubik", Arial, sans-serif;
+    background-color: #141414;
+    color: #e5e5e5;
+    line-height: 1.6;
+}
+h1 {
+    color: #633183;
+    font-size: 36px;
+}
+a:hover {
+color: #9e81b8;
+}
+h1 , h2{
+    font-family: "Suez One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* === כותרת עליונה== */
+header {
+    background-color: #000000;
+    background-image: url("../images/background.jpg");
+    background-position: center;
+    background-size: cover;
+    padding: 12px;
+    border-bottom: 2px solid #9f68ff;
+}
+
+header img {
+    width: 180px;
+    border: 2px solid #9f68ff00;
+    border-radius: 40px;
+}
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+nav {
+    color: #555555;
+}
+nav a.active {
+    color: #633183;
+}
+/* ===== כרטיסי הסרטים ===== */
+.movie h2 {
+    color: #633183;
+    font-size: 24px;
+}
+.movie span {
+    color: #9a9a9a;
+    font-weight: bold;
+}
+.movie a {
+    color: #633183;
+}
+.movie img {
+    width: 200px;
+    border: 2px solid #9f68ff;
+    border-radius: 8px;
+}
+.movie {
+    background-color: #252525 ;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    padding: 8px;
+    margin-bottom: 20px;
+}
+.movie:hover {
+    background-color: #201b28;
+    border-color: #8400ff;
+    box-shadow: 0 8px 20px rgba(131, 24, 245, 0.22);
+}
+/* ===== עמוד אודות ===== */
+.about img {
+    width: 200px;
+    border: 3px solid #6d18f5;
+    border-radius: 50%;
+    box-shadow: 0 4px 14px rgba(116, 24, 245, 0.25);
+}
+.about h2 span {
+    color: #633183;
+}
+/* ===== כותרת תחתונה ===== */
+footer {
+    background-color: #000000;
+    color: #9a9a9a;
+    text-align: center;
+    font-size: 14px;
+}
+footer a {
+    color: #ffffff;
+}
+
+footer span {
+    color: #633183;
+    font-weight: bold;
+}
