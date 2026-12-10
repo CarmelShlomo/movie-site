@@ -68,12 +68,25 @@ nav a.active {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
     padding: 8px;
     margin-bottom: 20px;
+    display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+.movie-poster {
+  width: 180px;           
+  height: auto;
+  flex-shrink: 0;         
+}
+
+.movie-details {
+  flex: 1;                
 }
 .movie:hover {
     background-color: #201b28;
     border-color: #8400ff;
     box-shadow: 0 8px 20px rgba(131, 24, 245, 0.22);
 }
+
 /* ===== עמוד אודות ===== */
 .about img {
     width: 200px;
